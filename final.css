@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+.container{
+    width: 163 px;
+    height: 101 px;
+    margin-top: 6px;
+    margin-left: 225px;
+}
+.navbar{
+    width:702px;
+    height:19px;
+    margin: top 47px;
+    line-height: 773px;
+}
+.banner{
+    width:800px;
+    height:296px;
+    text-align: center;
+    justify-items: center;
+    background-color: blue;
+}
+.about{
+    
+}
+
+
+
+
+
+
+
+
+
